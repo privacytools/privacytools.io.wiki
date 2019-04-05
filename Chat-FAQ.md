@@ -1,8 +1,12 @@
 Frequently asked questions about [Privacytools.io chat](https://matrix.to/#/#general:privacytools.io)
 
-## Why it's not encrypted?
+## Is #general:privacytools.io chat encrypted?
 
-As it's a public and anyone can join, encryption wouldn't provide additional value. It might also make participating more difficult as not all Matrix clients support encryption and it gets more difficult as the room grows.
+Messages sent to the `#general` chat are encrypted from with client-to-server encryption, i.e. HTTPS. This means that your messages can't be viewed by an attacker on your network, or your ISP, etc. **However**, because this is a public chat room anybody can view your messages if they are a member, and newcomers will be able to see all message history. Do not say anything in rooms that don't use End-to-End (E2E) encryption that you wouldn't want tied to you personally.
+
+## Why is it not E2E encrypted?
+
+As it's a public and anyone can join, End-to-End encryption (E2EE) wouldn't provide additional value. It might also make participating more difficult as not all Matrix clients support E2EE and it gets more difficult as the room grows.
 
 ## Why do XMPP users keep joining and leaving all the time?
 
@@ -10,4 +14,4 @@ As it's a public and anyone can join, encryption wouldn't provide additional val
 
 ## Isn't Matrix behind Cloudflare?
 
-Matrix.org is, Privacytools.io isn't.
+Matrix.org is, Privacytools.io isn't. If you use our homeserver and [our Riot install](https://riot.privacytools.io/), you should be good.
