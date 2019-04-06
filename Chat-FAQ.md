@@ -15,3 +15,7 @@ As it's a public and anyone can join, End-to-End encryption (E2EE) wouldn't prov
 ## Isn't Matrix behind Cloudflare?
 
 Matrix.org is, Privacytools.io isn't. If you use our homeserver and [our Riot install](https://riot.privacytools.io/), you should be good.
+
+## What happens when I remove a message in Riot?
+
+Your homeserver will send a removal request for that message and some clients will render it as a black line, but by editing the source it's possibly for homeserver to not respect it and do nothing. If the room is bridged to protocols that don't support message removals (IRC, XMPP), their users see nothing happening.
