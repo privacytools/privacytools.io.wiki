@@ -1,5 +1,13 @@
 Frequently asked questions about [Privacytools.io chat](https://matrix.to/#/#general:privacytools.io)
 
+## How do I log in on another client?
+
+Homeserver: `https://chat.privacytools.io`
+
+Identity Server: `https://vector.im`
+
+If you fill in your complete username (`@username:privacytools.io`) when signing in it should fill in the above info automatically. **Bonus question: Why do I need to use vector.im?** Because Identity Servers are not federated and it’s the only one. Once more development is done to that regard we will host our own. 
+
 ## Is #general:privacytools.io chat encrypted?
 
 Messages sent to the `#general` chat are encrypted from with client-to-server encryption, i.e. HTTPS. This means that your messages can't be viewed by an attacker on your network, or your ISP, etc. **However**, because this is a public chat room anybody can view your messages if they are a member, and newcomers will be able to see all message history. Do not say anything in rooms that don't use End-to-End (E2E) encryption that you wouldn't want tied to you personally.
