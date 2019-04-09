@@ -12,6 +12,8 @@ If you fill in your complete username (`@username:privacytools.io`) when signing
 
 Messages sent to the `#general` chat are encrypted from with client-to-server encryption, i.e. HTTPS. This means that your messages can't be viewed by an attacker on your network, or your ISP, etc. **However**, because this is a public chat room anybody can view your messages if they are a member, and newcomers will be able to see all message history. Do not say anything in rooms that don't use End-to-End (E2E) encryption that you wouldn't want tied to you personally.
 
+* [Public log on view.matrix.org](https://view.matrix.org/room/!tYmNuaXMRnHEZWdDqp:privacytools.io/)
+
 ## Why is it not E2E encrypted?
 
 As it's a public and anyone can join, End-to-End encryption (E2EE) wouldn't provide additional value. It might also make participating more difficult as not all Matrix clients support E2EE and it gets more difficult as the room grows.
