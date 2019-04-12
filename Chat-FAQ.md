@@ -6,7 +6,11 @@ Homeserver: `https://chat.privacytools.io`
 
 Identity Server: `https://vector.im`
 
-If you fill in your complete username (`@username:privacytools.io`) when signing in it should fill in the above info automatically. **Bonus question: Why do I need to use vector.im?** Because Identity Servers are not federated and it’s the only one. Once more development is done to that regard we will host our own. 
+If you fill in your complete username (`@username:privacytools.io`) when signing in it should fill in the above info automatically. **Bonus question: Why do I need to use vector.im?** Because Identity Servers are not federated and it’s the only one. Once more development is done to that regard we will host our own.
+
+## Why is it so slow?
+
+A little bit of lag is expected due to how the Matrix protocol currently functions, especially when first joining large rooms. If it’s *really* slow, you’re probably a member of the `matrix.org` homeserver. You can check by looking what comes after the `:` but if you’re not sure, you probably are a member of theirs since it’s the default in most clients. The `matrix.org` server is terrible. You should strongly consider joining another public server like `chat.privacytools.io` or one on [this list compiled by hello-matrix.net](https://www.hello-matrix.net/public_servers.php).
 
 ## Is #general:privacytools.io chat encrypted?
 
