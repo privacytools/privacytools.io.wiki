@@ -6,7 +6,9 @@ Homeserver: `https://chat.privacytools.io`
 
 Identity Server: `https://vector.im`
 
-If you fill in your complete username (`@username:privacytools.io`) when signing in it should fill in the above info automatically. **Bonus question: Why do I need to use vector.im?** Because Identity Servers are not federated and it’s the only one. Once more development is done to that regard we will host our own.
+If you fill in your complete username (`@username:privacytools.io`) when signing in it should fill in the above info automatically. 
+
+**Bonus question: Why do I need to use vector.im?** You don't necessarily need to. Feel free to use another one but note that Identity Servers are not federated. Once more development is done to that regard we will host our own.
 
 ## Why is it so slow?
 
